@@ -1,0 +1,6 @@
+{
+  "name": "Ne Pişirsem?",
+  "description": "Türk mutfağına özel dolaptaki malzemelerle lezzetli tarifler bulma, haftalık menü ve akıllı alışveriş listesi uygulaması",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
